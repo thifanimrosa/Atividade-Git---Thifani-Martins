@@ -1,0 +1,44 @@
+.body{
+    background-image: url(image1.png); 
+    background-repeat: no-repeat;
+    background-size: 400px;
+    background-attachment: fixed;
+    background-position: right;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navegação{
+    padding: 5px;
+    margin: 5px;
+    justify-content: center;
+    display: flex;
+}
+
+.menu{
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    padding: 10px;
+    margin: 15px;
+    background-color: rgb(107, 223, 96);
+    border-radius: 100px;
+}
+
+.h3{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:rgb(104, 104, 104)
+}
+
+.h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(20, 112, 20);
+}
+
+.primeiroparagrafo{
+    color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    background-color: brown;
+    border: 2px solid rgba(255, 0, 0, 0.582);
+    justify-content: center;
+    display: flex;
+}
